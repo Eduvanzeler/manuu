@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Você não é a minha vida, mas é a razão dela 💚</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="playlist-header">
+    <img src="imagens/capa.jpg" alt="Capa da Playlist" class="playlist-cover" />
+    <div class="playlist-info">
+      <h2>Playlist de Amor 💚</h2>
+      <h1>Você não é a minha vida, mas é a razão dela 💚</h1>
+      <p>Feita com amor para o seu aniversário 💞</p>
+    </div>
+  </header>
+
+  <main class="playlist">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Título</th>
+          <th>Artista</th>
+        </tr>
+      </thead>
+      <tbody id="playlistBody">
+        <tr onclick="playSong(0)">
+          <td>1</td>
+          <td>Liberdade Provisória</td>
+          <td>Henrique & Juliano</td>
+        </tr>
+        <tr onclick="playSong(1)">
+          <td>2</td>
+          <td>Louca de Saudade</td>
+          <td>Jorge & Mateus</td>
+        </tr>
+        <tr onclick="playSong(2)">
+          <td>3</td>
+          <td>Só Falta Cê Prestar</td>
+          <td>Grelo</td>
+        </tr>
+        <tr onclick="playSong(3)">
+          <td>4</td>
+          <td>Paredões</td>
+          <td>Grelo & Henrique & Juliano</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="player">
+    <div class="player-left">
+      <img src="imagens/capa.jpg" alt="CD" class="cd" id="cd" />
+      <div class="music-info">
+        <p id="trackName">Selecione uma música</p>
+      </div>
+    </div>
+
+    <div class="player-controls">
+      <button id="prev">⏮️</button>
+      <button id="play">▶️</button>
+      <button id="next">⏭️</button>
+    </div>
+  </footer>
+
+  <section class="mensagem">
+    <p>
+      Sabe que eu te amo muito e, nesse dia especial, eu não queria que passasse em branco, nem que fosse com algo simples.<br><br>
+      Não te prometo o mundo porque hoje eu não tenho nada. Mas prometo me esforçar ao máximo para que um dia eu possa te dar tudo isso, para que eu possa ser tudo para você.<br><br>
+      Mesmo com muitos erros, muitos "vai e vem" kk, eu tenho a mais pura certeza de que eu te amo e te quero do meu lado.<br><br>
+      Desejo tudo de bom para vc amor! Sei que tem um potencial enorme e que ainda vai crescer muito. Quero estar ao seu lado ao decorrer de tudo isso para que possamos crescer juntos.<br><br>
+      <b>Feliz aniversário, meu amor 💞</b>
+    </p>
+  </section>
+
+  <audio id="audio"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

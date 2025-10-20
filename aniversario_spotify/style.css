@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background: #121212;
+}
+
+.playlist-header {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  background: linear-gradient(180deg, #1db954, #121212);
+}
+
+.playlist-cover {
+  width: 200px;
+  height: 200px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px #000;
+  object-fit: cover;
+}
+
+.playlist-info {
+  margin-left: 30px;
+}
+
+.playlist-info h1 {
+  font-size: 2.2em;
+  margin: 10px 0;
+}
+
+.playlist-info h2 {
+  text-transform: uppercase;
+  font-size: 0.9em;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+.playlist table {
+  width: 90%;
+  margin: 40px auto;
+  border-collapse: collapse;
+}
+
+.playlist th, .playlist td {
+  padding: 15px;
+  text-align: left;
+}
+
+.playlist tbody tr {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.playlist tbody tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.player {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #181818;
+  padding: 15px 30px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.5);
+}
+
+.player-left {
+  display: flex;
+  align-items: center;
+}
+
+.cd {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 15px;
+  transition: transform 0.3s ease;
+}
+
+.cd.playing {
+  animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.player-controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5em;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.player-controls button:hover {
+  color: #1db954;
+  transform: scale(1.2);
+}
+
+.mensagem {
+  max-width: 700px;
+  margin: 140px auto 100px auto;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  text-align: center;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
